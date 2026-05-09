@@ -15,7 +15,7 @@
 
 Across Africa, vehicle repairs have always started with a guess. Fortel changes that.
 
-We build connected hardware and software that scans your car for faults in seconds — identifies the problem, and delivers a clear solution in the language you actually speak. Tuned for Africa's real roads, real budgets, and real conditions.
+We build connected hardware and software that scans your car for faults in seconds, identifies the problem, and delivers a clear solution in the language you actually speak. Tuned for Africa's real roads, real budgets, and real conditions.
 
 
 ## Mission
